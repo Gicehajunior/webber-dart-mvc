@@ -1,0 +1,18 @@
+name: dartWebber
+description: A Dart web multi-view project
+version: 1.0.0
+executables:  
+  build: bin/webber.dart
+
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  universal_html: "^2.2.4"
+  path: ^1.9.1
+  build: ^4.0.0
+
+dev_dependencies:
+  build_runner: ^2.4.0
